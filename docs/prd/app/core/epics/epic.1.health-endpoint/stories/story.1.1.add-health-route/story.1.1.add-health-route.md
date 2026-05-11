@@ -1,14 +1,17 @@
 ---
 id: story.1.1.add-health-route
 title: "Add health route"
-status: ready-for-review
+status: accepted
 epic: epic.1.health-endpoint
 github_issue: 1
+pr_number: 2
+updated: 2026-05-11
+completed_date: 2026-05-11
 ---
 
 # Story 1.1: Add health route
 
-**Status:** Ready for Review
+**Status:** Accepted
 
 ## Story
 
@@ -34,6 +37,58 @@ So that uptime monitors can probe the service without triggering business logic.
 - [x] Add `/health` route handler
 - [x] Write Jest test using supertest
 - [x] Ensure route is registered before `app.listen`
+
+## Definition of Done - PASSED ✅
+
+**Status:** ACCEPTED
+
+### QA Report Summary
+
+**QA Report**: `story.1.1.qa.1.health-route.md`
+**Gate File**: `story.1.1.gate.1.health-route.yml`
+**Gate Status**: ✅ PASS
+**Quality Score**: 100/100
+
+All Definition of Done criteria verified:
+
+✅ **Acceptance Criteria:** All 4 criteria met
+✅ **Unit Tests:** 1/1 Jest tests passing — `src/routes/health.test.js`
+✅ **PR Review:** PR #2 open — feat(story.1.1): add GET /health endpoint
+✅ **Security Review:** PASS — no secrets, no sensitive data, no attack surface
+✅ **Compliance:** NOT_APPLICABLE — no PII, no UI, no payments
+✅ **Documentation:** Change Log, Dev Agent Record, package.json all updated
+
+**Story marked as ACCEPTED on:** 2026-05-11
+
+**Detailed Verification Log:** See `story.1.1.dod.1.add-health-route.md`
+
+---
+
+## QA Testing Results
+
+**QA Status**: ✅ PASS
+**QA Engineer**: QA Engineer (automated)
+**Testing Date**: 2026-05-11
+**Quality Score**: 100/100
+**Gate Decision**: PASS
+
+### QA Report
+
+- **Full Report**: [story.1.1.qa.1.health-route.md](./story.1.1.qa.1.health-route.md)
+- **Gate File**: [story.1.1.gate.1.health-route.yml](./story.1.1.gate.1.health-route.yml)
+
+### Test Coverage Summary
+
+- **Acceptance Criteria Tested**: 4/4
+- **Tests Executed**: 1
+- **Critical Issues**: 0
+- **NFR Status**: Security: PASS, Performance: PASS, Reliability: PASS, Maintainability: PASS
+
+### Key Findings
+
+No issues found. 100% test coverage. All ACs verified.
+
+---
 
 ## Dev Agent Record
 
