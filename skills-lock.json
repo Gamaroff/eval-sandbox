@@ -1,0 +1,611 @@
+{
+  "version": 1,
+  "skills": {
+    "agent-md-refactor": {
+      "source": "Gamaroff/agent-skills",
+      "sourceType": "github",
+      "skillPath": "skills/agent-md-refactor/SKILL.md",
+      "computedHash": "9f14bb508210b151185f74869e5b519a64d441c53687b0658b269a12d1577019"
+    },
+    "analyst": {
+      "source": "Gamaroff/agent-skills",
+      "sourceType": "github",
+      "skillPath": "skills/analyst/SKILL.md",
+      "computedHash": "1ed390413125df88b8f90685d99cdac577270c8b8f67037d892f19d78ad74dd5"
+    },
+    "api-endpoint-validator": {
+      "source": "Gamaroff/agent-skills",
+      "sourceType": "github",
+      "skillPath": "skills/api-endpoint-validator/SKILL.md",
+      "computedHash": "562d211c4c0090fd50b018b672032cf104619143ccc3b1c8c7438989b0e5d4fb"
+    },
+    "architect": {
+      "source": "Gamaroff/agent-skills",
+      "sourceType": "github",
+      "skillPath": "skills/architect/SKILL.md",
+      "computedHash": "b080bdb133c5d9ec154e623d8d098a3e0c44965472d9cb0261c1b5d081bd6882"
+    },
+    "autoskill": {
+      "source": "Gamaroff/agent-skills",
+      "sourceType": "github",
+      "skillPath": "skills/autoskill/SKILL.md",
+      "computedHash": "08d0306990c68eae98dc3ba68a7b5981bf8eb349fde94163327331fc65c1815c"
+    },
+    "book-typesetter-pro": {
+      "source": "Gamaroff/agent-skills",
+      "sourceType": "github",
+      "skillPath": "skills/book-typesetter-pro/SKILL.md",
+      "computedHash": "772e0af5952c1ca85307a3d1a3bb54736759af0c888d69b528b65edebf21c2b5"
+    },
+    "brainstorming": {
+      "source": "Gamaroff/agent-skills",
+      "sourceType": "github",
+      "skillPath": "skills/brainstorming/SKILL.md",
+      "computedHash": "9449bfad5ff886c469f3d6306e9990e890aeec7c7cfde36a965af78944b03321"
+    },
+    "brownfield-prd-template": {
+      "source": "Gamaroff/agent-skills",
+      "sourceType": "github",
+      "skillPath": "skills/brownfield-prd-template/SKILL.md",
+      "computedHash": "09dd9870dd2439ff87e9195a8fb2b19f511aff4539fef2be7d24e2956f154804"
+    },
+    "browser-use": {
+      "source": "Gamaroff/agent-skills",
+      "sourceType": "github",
+      "skillPath": "skills/browser-use/SKILL.md",
+      "computedHash": "5291a00e119a013bdeccb5bb0336ca759f6c73654683870f3c92806df1431909"
+    },
+    "building-components": {
+      "source": "Gamaroff/agent-skills",
+      "sourceType": "github",
+      "skillPath": "skills/building-components/SKILL.md",
+      "computedHash": "999b9c2e7c899ee5703bcbd70cdca26996cabf2f63e2475c321f62b70304b439"
+    },
+    "change-checklist": {
+      "source": "Gamaroff/agent-skills",
+      "sourceType": "github",
+      "skillPath": "skills/change-checklist/SKILL.md",
+      "computedHash": "b6e60f482e20c87dcef0998984e505aabd8aee334ce4e29c8280f044ad971c3d"
+    },
+    "change-management": {
+      "source": "Gamaroff/agent-skills",
+      "sourceType": "github",
+      "skillPath": "skills/change-management/SKILL.md",
+      "computedHash": "6e64c884216456f96a64e190f1a40f18e2f7b0cd34790f3b594e3931fa7d2b9a"
+    },
+    "code-smell-validator": {
+      "source": "Gamaroff/agent-skills",
+      "sourceType": "github",
+      "skillPath": "skills/code-smell-validator/SKILL.md",
+      "computedHash": "1a5f707d9733efd9714adb09d1c66e95845d9ecd5a4fc89375c8547664b36673"
+    },
+    "command-development": {
+      "source": "Gamaroff/agent-skills",
+      "sourceType": "github",
+      "skillPath": "skills/command-development/SKILL.md",
+      "computedHash": "88ea8d1179d7d30aee9621d9523f3f9864d96e1ac218ee0e938102a7b49ace4d"
+    },
+    "commit-changes": {
+      "source": "Gamaroff/agent-skills",
+      "sourceType": "github",
+      "skillPath": "skills/commit-changes/SKILL.md",
+      "computedHash": "d778319894e9256baa4116e492e95c88c744eae66707dafed2e260d0a0bb494a"
+    },
+    "correct-course": {
+      "source": "Gamaroff/agent-skills",
+      "sourceType": "github",
+      "skillPath": "skills/correct-course/SKILL.md",
+      "computedHash": "043110940d7babc9394afcc83d71d76174ec083416449380874bc106ddb64010"
+    },
+    "create-architecture-doc": {
+      "source": "Gamaroff/agent-skills",
+      "sourceType": "github",
+      "skillPath": "skills/create-architecture-doc/SKILL.md",
+      "computedHash": "941a1c4a688c33914674d97d09e02d193e57284a252e604d46c1ec519c050d4d"
+    },
+    "create-branch": {
+      "source": "Gamaroff/agent-skills",
+      "sourceType": "github",
+      "skillPath": "skills/create-branch/SKILL.md",
+      "computedHash": "21fd7390c4dd9794b7c9d746e6863521ead479754c37c352e2b8499b63fad915"
+    },
+    "create-bug-report": {
+      "source": "Gamaroff/agent-skills",
+      "sourceType": "github",
+      "skillPath": "skills/create-bug-report/SKILL.md",
+      "computedHash": "cf7bec346958408be76bcc4efe16ea57823fe0e9a8911113f5c740de5754bcc0"
+    },
+    "create-doc": {
+      "source": "Gamaroff/agent-skills",
+      "sourceType": "github",
+      "skillPath": "skills/create-doc/SKILL.md",
+      "computedHash": "04cbcc504beeb3a743f77f12769f5e103ef0a2a27e03bc47ac4524dbcc1d466b"
+    },
+    "create-epic": {
+      "source": "Gamaroff/agent-skills",
+      "sourceType": "github",
+      "skillPath": "skills/create-epic/SKILL.md",
+      "computedHash": "6f9faf2eec4b86c2e947c2315765e6b3e249c6d072ff67eada15e15135f48f87"
+    },
+    "create-epics-from-shards": {
+      "source": "Gamaroff/agent-skills",
+      "sourceType": "github",
+      "skillPath": "skills/create-epics-from-shards/SKILL.md",
+      "computedHash": "efc0313a00088048b2344858c3314bba0239542b24af843a8ed0b16bad27b533"
+    },
+    "create-frontend-spec": {
+      "source": "Gamaroff/agent-skills",
+      "sourceType": "github",
+      "skillPath": "skills/create-frontend-spec/SKILL.md",
+      "computedHash": "fa10325f4d5714cc92a5c7b37eb4112dd6598c07befac86e88a6799462cd7dc5"
+    },
+    "create-issue": {
+      "source": "Gamaroff/agent-skills",
+      "sourceType": "github",
+      "skillPath": "skills/create-issue/SKILL.md",
+      "computedHash": "26f19451f8ff546befb3f8c9b6a81ec9fbefd265377a50164dba475265933753"
+    },
+    "create-pr": {
+      "source": "Gamaroff/agent-skills",
+      "sourceType": "github",
+      "skillPath": "skills/create-pr/SKILL.md",
+      "computedHash": "68d5f930a1347e89f2c37cd2b2f6a917e8bc894c7f74b3d8148c9a304635a094"
+    },
+    "create-prd": {
+      "source": "Gamaroff/agent-skills",
+      "sourceType": "github",
+      "skillPath": "skills/create-prd/SKILL.md",
+      "computedHash": "e544ec688f9603159962468431ac840728082bb08ad087eb9b9cb224a8c43603"
+    },
+    "create-research-prompt": {
+      "source": "Gamaroff/agent-skills",
+      "sourceType": "github",
+      "skillPath": "skills/create-research-prompt/SKILL.md",
+      "computedHash": "e54d710b488bd31d367bf55cf9b25cc6b1e88aa76bdf1aa8428965cfed76ef81"
+    },
+    "create-skill": {
+      "source": "Gamaroff/agent-skills",
+      "sourceType": "github",
+      "skillPath": "skills/create-skill/SKILL.md",
+      "computedHash": "c1caae27693bdd261a45613eb481a7e71d6550fa151fe8d8553ba2643cb76fb4"
+    },
+    "create-story": {
+      "source": "Gamaroff/agent-skills",
+      "sourceType": "github",
+      "skillPath": "skills/create-story/SKILL.md",
+      "computedHash": "afdfeecccb7ed478bfcf1e06c9014331adb8b60a60eeda64f9181b2858b2e9a2"
+    },
+    "create-task": {
+      "source": "Gamaroff/agent-skills",
+      "sourceType": "github",
+      "skillPath": "skills/create-task/SKILL.md",
+      "computedHash": "8cc6478f295439dbad6f17620e702ec7fa410dbcc4e7cf5bb959b5e011c4ea12"
+    },
+    "deep-research-prompt": {
+      "source": "Gamaroff/agent-skills",
+      "sourceType": "github",
+      "skillPath": "skills/deep-research-prompt/SKILL.md",
+      "computedHash": "ab58b8f1b3c2d11c8fba54499bb6a1daf7dc76c313c6a6313b02639908358955"
+    },
+    "deploy-remote": {
+      "source": "Gamaroff/agent-skills",
+      "sourceType": "github",
+      "skillPath": "skills/deploy-remote/SKILL.md",
+      "computedHash": "04476fa338b0ef1ab6e1e520b746c202c952969b92258991ec05b4ab0e4d8627"
+    },
+    "develop": {
+      "source": "Gamaroff/agent-skills",
+      "sourceType": "github",
+      "skillPath": "skills/develop/SKILL.md",
+      "computedHash": "f338356bffcfeba302123671a5da1bbcc4ec0a9d315c5fe0f3c01212c915d84b"
+    },
+    "develop-story": {
+      "source": "Gamaroff/agent-skills",
+      "sourceType": "github",
+      "skillPath": "skills/develop-story/SKILL.md",
+      "computedHash": "1284f36cd30dcce4a061a070c1fa16829d2d8eeb299ae233d523e7962b29e8de"
+    },
+    "develop-task": {
+      "source": "Gamaroff/agent-skills",
+      "sourceType": "github",
+      "skillPath": "skills/develop-task/SKILL.md",
+      "computedHash": "98cdc239c4ee3e4ed3827bc7fc86588a3773fbc8125b50bc07f80a04785a3f77"
+    },
+    "docker": {
+      "source": "Gamaroff/agent-skills",
+      "sourceType": "github",
+      "skillPath": "skills/docker/SKILL.md",
+      "computedHash": "a16da0e348de40feb37adc2ae67e117aa9205423fb31b5e748461205d0b79709"
+    },
+    "document-existing-project": {
+      "source": "Gamaroff/agent-skills",
+      "sourceType": "github",
+      "skillPath": "skills/document-existing-project/SKILL.md",
+      "computedHash": "3487d72c40515996fb7dd3d38ca432203ee18e49ad9d3fb2453d16a45e9551a3"
+    },
+    "document-project": {
+      "source": "Gamaroff/agent-skills",
+      "sourceType": "github",
+      "skillPath": "skills/document-project/SKILL.md",
+      "computedHash": "6c3cb0f7315c7179d2b28cf80418569ebfec06bee0564062ac23e8bdee9bfa6d"
+    },
+    "documentation-standards-validator": {
+      "source": "Gamaroff/agent-skills",
+      "sourceType": "github",
+      "skillPath": "skills/documentation-standards-validator/SKILL.md",
+      "computedHash": "f042f85d9961e3a6b29c3b9b95766943c88ac54dfadaeb438d05626f3167f78c"
+    },
+    "edit-epic": {
+      "source": "Gamaroff/agent-skills",
+      "sourceType": "github",
+      "skillPath": "skills/edit-epic/SKILL.md",
+      "computedHash": "bec6cf59e04e1c22f2957da1fbfa1cc4ffd934bf929b7bdef3f4f55088a0a8da"
+    },
+    "edit-story": {
+      "source": "Gamaroff/agent-skills",
+      "sourceType": "github",
+      "skillPath": "skills/edit-story/SKILL.md",
+      "computedHash": "c20f33496208e24a2be73d0491efb89000ae8e8d891f6f4807707349003d0426"
+    },
+    "enforce-standards": {
+      "source": "Gamaroff/agent-skills",
+      "sourceType": "github",
+      "skillPath": "skills/enforce-standards/SKILL.md",
+      "computedHash": "f376b3d5f0dded134f25d455386c5f3fa34320325ccd9286a2eb6eacaa97d033"
+    },
+    "ensure-epic-github-issue": {
+      "source": "Gamaroff/agent-skills",
+      "sourceType": "github",
+      "skillPath": "skills/ensure-epic-github-issue/SKILL.md",
+      "computedHash": "85c6c390098c97b01bb886fa058f2c284a4f235c1d2dea6d1a3394d22f88ca25"
+    },
+    "ensure-epic-jira-issue": {
+      "source": "Gamaroff/agent-skills",
+      "sourceType": "github",
+      "skillPath": "skills/ensure-epic-jira-issue/SKILL.md",
+      "computedHash": "09eba6435da8069ebc7e47103338f22374edfe9a6600a2c0ea23764815df9181"
+    },
+    "epic-registry-manager": {
+      "source": "Gamaroff/agent-skills",
+      "sourceType": "github",
+      "skillPath": "skills/epic-registry-manager/SKILL.md",
+      "computedHash": "08bef9c3d065184e0399f24870efa08726093308c9863211f7b184df420d0676"
+    },
+    "error-handling-enforcer": {
+      "source": "Gamaroff/agent-skills",
+      "sourceType": "github",
+      "skillPath": "skills/error-handling-enforcer/SKILL.md",
+      "computedHash": "d3c71d476bcbf02ed260bea17f6faa3e1f0767823ee3fa28cb7ef627909b42ed"
+    },
+    "execute-architect-checklist": {
+      "source": "Gamaroff/agent-skills",
+      "sourceType": "github",
+      "skillPath": "skills/execute-architect-checklist/SKILL.md",
+      "computedHash": "4265e7fec7cd9ba929d0ef0942e84db9caa2d36622a670058dbf918a9cfcae52"
+    },
+    "execute-checklist": {
+      "source": "Gamaroff/agent-skills",
+      "sourceType": "github",
+      "skillPath": "skills/execute-checklist/SKILL.md",
+      "computedHash": "11dee5034cc72cd04c160b66ea7d96e74153a3057dcda1fa7f6876e486398db1"
+    },
+    "extract": {
+      "source": "Gamaroff/agent-skills",
+      "sourceType": "github",
+      "skillPath": "skills/extract/SKILL.md",
+      "computedHash": "1bbe30b5be73a86971f6bccb37daae84aaafceaa6d23429d6a3a0442378ac4ec"
+    },
+    "finalise": {
+      "source": "Gamaroff/agent-skills",
+      "sourceType": "github",
+      "skillPath": "skills/finalise/SKILL.md",
+      "computedHash": "a13cb165487b14a42d7ece42f1fb5c51eb80f051a6f4319c8e37a2d4301b0cec"
+    },
+    "find-skills": {
+      "source": "Gamaroff/agent-skills",
+      "sourceType": "github",
+      "skillPath": "skills/find-skills/SKILL.md",
+      "computedHash": "6412eb4eb3b91595ebab937f0c69501240e7ba761b3d82510b5cf506ec5c7adc"
+    },
+    "generate-ui-prompt": {
+      "source": "Gamaroff/agent-skills",
+      "sourceType": "github",
+      "skillPath": "skills/generate-ui-prompt/SKILL.md",
+      "computedHash": "3bcf3378f1f938e36a08962b6c708a4e1281e03617111394b93fcfd2184ad83c"
+    },
+    "git-time-travel": {
+      "source": "Gamaroff/agent-skills",
+      "sourceType": "github",
+      "skillPath": "skills/git-time-travel/SKILL.md",
+      "computedHash": "1fc056ba18e142863fa950f330f563ac8c31cbe89b25f0e519eeeab07ee6698a"
+    },
+    "greenfield-prd": {
+      "source": "Gamaroff/agent-skills",
+      "sourceType": "github",
+      "skillPath": "skills/greenfield-prd/SKILL.md",
+      "computedHash": "a38ee8d42bff53e18aa83b7eba5345faa3b1a93a690d0c7f9946ccc6dc496621"
+    },
+    "harden": {
+      "source": "Gamaroff/agent-skills",
+      "sourceType": "github",
+      "skillPath": "skills/harden/SKILL.md",
+      "computedHash": "f8ce420b3c78b90707704122264da76514c793ac0e12fb9540ace68d257c231c"
+    },
+    "humaniser": {
+      "source": "Gamaroff/agent-skills",
+      "sourceType": "github",
+      "skillPath": "skills/humaniser/SKILL.md",
+      "computedHash": "cedf06bf0eb694a64536c127f0f26e458558ef0145d03593c9346255c218c752"
+    },
+    "humanize-text": {
+      "source": "Gamaroff/agent-skills",
+      "sourceType": "github",
+      "skillPath": "skills/humanize-text/SKILL.md",
+      "computedHash": "75183729aa543fa3d27bc1f2f32242e453379d8c287765096620f891e3fbecf2"
+    },
+    "jira-epic-creator": {
+      "source": "Gamaroff/agent-skills",
+      "sourceType": "github",
+      "skillPath": "skills/jira-epic-creator/SKILL.md",
+      "computedHash": "3647f3a276336a4f2371c9ded6c4d4df6aa98f06136f846cd03dc7982e17b39f"
+    },
+    "mermaid-architect": {
+      "source": "Gamaroff/agent-skills",
+      "sourceType": "github",
+      "skillPath": "skills/mermaid-architect/SKILL.md",
+      "computedHash": "df6db1c9558caf4677d286e72176a51bd2448f59fb7e7fae5715d749761c71f1"
+    },
+    "navigation-pattern-validator": {
+      "source": "Gamaroff/agent-skills",
+      "sourceType": "github",
+      "skillPath": "skills/navigation-pattern-validator/SKILL.md",
+      "computedHash": "acc1457171a431c6899ac861ad1fc85293c455518e9dbc7ec2713f1059427684"
+    },
+    "nestjs-debug": {
+      "source": "Gamaroff/agent-skills",
+      "sourceType": "github",
+      "skillPath": "skills/nestjs-debug/SKILL.md",
+      "computedHash": "e66dd7938093604582a26abfbb1a31f974fe7cf7ac589ffbff248787f572fb1a"
+    },
+    "nestjs-patterns": {
+      "source": "Gamaroff/agent-skills",
+      "sourceType": "github",
+      "skillPath": "skills/nestjs-patterns/SKILL.md",
+      "computedHash": "0df1e86d3e09560c0fe2e2e0856f47ed587526525e2e2a7c9de2cf82fa9576f5"
+    },
+    "offline-first-enforcer": {
+      "source": "Gamaroff/agent-skills",
+      "sourceType": "github",
+      "skillPath": "skills/offline-first-enforcer/SKILL.md",
+      "computedHash": "3c337e71a9e1f8b2d063ecd90af62298a3b2b1dee15b9d1a951ef38a6145a51c"
+    },
+    "optimize": {
+      "source": "Gamaroff/agent-skills",
+      "sourceType": "github",
+      "skillPath": "skills/optimize/SKILL.md",
+      "computedHash": "f7adc2a2e540a590978b567d82985062bfada83385f5ad5d50b13a127cdc96d6"
+    },
+    "parallel-stories": {
+      "source": "Gamaroff/agent-skills",
+      "sourceType": "github",
+      "skillPath": "skills/parallel-stories/SKILL.md",
+      "computedHash": "0c89195afe261f7b071f6798ac98dd76a1f6786bebf59fb58386ef5cbcb4a8d8"
+    },
+    "performance-optimizer": {
+      "source": "Gamaroff/agent-skills",
+      "sourceType": "github",
+      "skillPath": "skills/performance-optimizer/SKILL.md",
+      "computedHash": "9a6ab04a0b5b6aaa7238a7b5b32ad3123869bf99775c16131f672444798bf7a8"
+    },
+    "platform-separation-validator": {
+      "source": "Gamaroff/agent-skills",
+      "sourceType": "github",
+      "skillPath": "skills/platform-separation-validator/SKILL.md",
+      "computedHash": "03efd61fe8fed7dcf090632a8ae3f483ccb6236b7570f028922cf0fdacef7a1a"
+    },
+    "pm-checklist": {
+      "source": "Gamaroff/agent-skills",
+      "sourceType": "github",
+      "skillPath": "skills/pm-checklist/SKILL.md",
+      "computedHash": "06a93311d101803b8843eb043104d494c5e6871b1152946f7311e47494b083f3"
+    },
+    "pm-coordinator": {
+      "source": "Gamaroff/agent-skills",
+      "sourceType": "github",
+      "skillPath": "skills/pm-coordinator/SKILL.md",
+      "computedHash": "ef098805cf5e59e460f8b1ac53f007ba134b783989b1d58368f59587b7f65c5f"
+    },
+    "po": {
+      "source": "Gamaroff/agent-skills",
+      "sourceType": "github",
+      "skillPath": "skills/po/SKILL.md",
+      "computedHash": "f0d377e7a03978535bc973e626e8f7da20c75192fd2ec1b1f4b0817732d30bab"
+    },
+    "prd-template": {
+      "source": "Gamaroff/agent-skills",
+      "sourceType": "github",
+      "skillPath": "skills/prd-template/SKILL.md",
+      "computedHash": "3377ebaa76c8cbfec9fc39366762a940673ba1e33c521629debb723fccc92c04"
+    },
+    "qa-fix": {
+      "source": "Gamaroff/agent-skills",
+      "sourceType": "github",
+      "skillPath": "skills/qa-fix/SKILL.md",
+      "computedHash": "d7fc40793b7e6f8924434e16df3b7d48cdc921df2bee7ce95cbcd11da9ccff2e"
+    },
+    "qa-gate": {
+      "source": "Gamaroff/agent-skills",
+      "sourceType": "github",
+      "skillPath": "skills/qa-gate/SKILL.md",
+      "computedHash": "4566958511d8c5ee6c8f617a243391f6a227e17d087549ffa3d9f44b7e258490"
+    },
+    "qa-planning": {
+      "source": "Gamaroff/agent-skills",
+      "sourceType": "github",
+      "skillPath": "skills/qa-planning/SKILL.md",
+      "computedHash": "255dfe353fa7cbdaa07430978f96b3ede78ec9137012ab5bc3c35545a9b35d39"
+    },
+    "qa-story": {
+      "source": "Gamaroff/agent-skills",
+      "sourceType": "github",
+      "skillPath": "skills/qa-story/SKILL.md",
+      "computedHash": "f1e2f60210430c533bc2ed435b4e3a08b024b09618dbe4b3a5e507b8c8bb41a3"
+    },
+    "qa-task": {
+      "source": "Gamaroff/agent-skills",
+      "sourceType": "github",
+      "skillPath": "skills/qa-task/SKILL.md",
+      "computedHash": "cc4460ce9d28e250778c4785693a0a02b4d74d3e95720e07ed984f387662b4fa"
+    },
+    "railway-postgres-crud": {
+      "source": "Gamaroff/agent-skills",
+      "sourceType": "github",
+      "skillPath": "skills/railway-postgres-crud/SKILL.md",
+      "computedHash": "ecb460408ec51de2dee17689219005f660583d4915ae93c2c97994711c02e12c"
+    },
+    "react-native-debug": {
+      "source": "Gamaroff/agent-skills",
+      "sourceType": "github",
+      "skillPath": "skills/react-native-debug/SKILL.md",
+      "computedHash": "3548cf50d8c3d9b1f49c8b40915fa9dc7a29ed6c9fd5e23fe2f46afe5349eb5f"
+    },
+    "remember-insight": {
+      "source": "Gamaroff/agent-skills",
+      "sourceType": "github",
+      "skillPath": "skills/remember-insight/SKILL.md",
+      "computedHash": "a6e0313754fbf6d8a4c471551a2cce09a59e9da2d69826c14e94d586d018e700"
+    },
+    "research-prompt": {
+      "source": "Gamaroff/agent-skills",
+      "sourceType": "github",
+      "skillPath": "skills/research-prompt/SKILL.md",
+      "computedHash": "3d1c9a401008cdd3009d23f188adfe45f6f56687f6d2e63cd847adb93a2dbaf4"
+    },
+    "response-envelope-enforcer": {
+      "source": "Gamaroff/agent-skills",
+      "sourceType": "github",
+      "skillPath": "skills/response-envelope-enforcer/SKILL.md",
+      "computedHash": "9d228526bca1d16b8dc1814542ff88c86c93f54c8377e0a64b60afb542a7390a"
+    },
+    "review-epic": {
+      "source": "Gamaroff/agent-skills",
+      "sourceType": "github",
+      "skillPath": "skills/review-epic/SKILL.md",
+      "computedHash": "c05c407dfee0bf18ebb928a5e0689ceae7410ef1efe40175e26b88ac952e22b5"
+    },
+    "review-prd": {
+      "source": "Gamaroff/agent-skills",
+      "sourceType": "github",
+      "skillPath": "skills/review-prd/SKILL.md",
+      "computedHash": "8347cabcc3d1b1a68586bb5914cf6826e2a0ee8cf1bc3368e94103437c596292"
+    },
+    "review-story": {
+      "source": "Gamaroff/agent-skills",
+      "sourceType": "github",
+      "skillPath": "skills/review-story/SKILL.md",
+      "computedHash": "86f1c9705329869be7d993ac0c813ecba26f52b757bb0cf3b4a2dbda67e240ec"
+    },
+    "review-task": {
+      "source": "Gamaroff/agent-skills",
+      "sourceType": "github",
+      "skillPath": "skills/review-task/SKILL.md",
+      "computedHash": "6fb26d9a1b2c1147dedb1a54e9326850fc0633aedf7d15c92d70739835ec30d3"
+    },
+    "scrum-master": {
+      "source": "Gamaroff/agent-skills",
+      "sourceType": "github",
+      "skillPath": "skills/scrum-master/SKILL.md",
+      "computedHash": "e88e694721384cbc9146774ffe38674a8e672dacd5f35d70ed378766a922e17d"
+    },
+    "server-admin": {
+      "source": "Gamaroff/agent-skills",
+      "sourceType": "github",
+      "skillPath": "skills/server-admin/SKILL.md",
+      "computedHash": "2b56ab45ab620b838e1a31946c94b678833e85a0590eaf27f70c35a9487b364b"
+    },
+    "shard-doc": {
+      "source": "Gamaroff/agent-skills",
+      "sourceType": "github",
+      "skillPath": "skills/shard-doc/SKILL.md",
+      "computedHash": "061055580b62d5970b9d3d580a582f9353c9c5607e14b92bb54f56babcfd5e13"
+    },
+    "shard-prd": {
+      "source": "Gamaroff/agent-skills",
+      "sourceType": "github",
+      "skillPath": "skills/shard-prd/SKILL.md",
+      "computedHash": "2182236c32241a589bf455422024903e4b5c8de108037a900608a2f757a320ed"
+    },
+    "sync-jira-epic": {
+      "source": "Gamaroff/agent-skills",
+      "sourceType": "github",
+      "skillPath": "skills/sync-jira-epic/SKILL.md",
+      "computedHash": "e90b76cacd433139a0e8ca2c7e61d5f7591a03d51c9d8c3f090e0433744149d3"
+    },
+    "sync-jira-story": {
+      "source": "Gamaroff/agent-skills",
+      "sourceType": "github",
+      "skillPath": "skills/sync-jira-story/SKILL.md",
+      "computedHash": "760c56015981a45f65a4e531d00f3a495df1f1f3d667ca96d8fa8b7773cb55d4"
+    },
+    "sync-jira-task": {
+      "source": "Gamaroff/agent-skills",
+      "sourceType": "github",
+      "skillPath": "skills/sync-jira-task/SKILL.md",
+      "computedHash": "38d648cfedba13242090c52fe6ca188bd77c0db0241074544389ea5d2eea0266"
+    },
+    "tech-debt-audit": {
+      "source": "Gamaroff/agent-skills",
+      "sourceType": "github",
+      "skillPath": "skills/tech-debt-audit/SKILL.md",
+      "computedHash": "a3eb3729e606b43bf7e84bf5a8fb5dda53c5f036270b75ba02054f0aea28e1ff"
+    },
+    "test-co-location-enforcer": {
+      "source": "Gamaroff/agent-skills",
+      "sourceType": "github",
+      "skillPath": "skills/test-co-location-enforcer/SKILL.md",
+      "computedHash": "85eab396d8809a2c939efa7e660d2a7b17ffd813aa15fc90f2eb159a745c8c6f"
+    },
+    "testing-setup-nestjs": {
+      "source": "Gamaroff/agent-skills",
+      "sourceType": "github",
+      "skillPath": "skills/testing-setup-nestjs/SKILL.md",
+      "computedHash": "92035f60fc5d256d601da1e361aa0662b8f64a9e5a5080a08732b2f224f6f2c4"
+    },
+    "testing-setup-react-native": {
+      "source": "Gamaroff/agent-skills",
+      "sourceType": "github",
+      "skillPath": "skills/testing-setup-react-native/SKILL.md",
+      "computedHash": "d8cd69cfb14eadcd4ef994171bd60b25c6661656ce6c0f723958d74ff6573606"
+    },
+    "testing-setup-shared": {
+      "source": "Gamaroff/agent-skills",
+      "sourceType": "github",
+      "skillPath": "skills/testing-setup-shared/SKILL.md",
+      "computedHash": "e707b45beea90f8f347c934bff5626faaf8cb577d88230a6dbf0f1c7f2c8c2f4"
+    },
+    "upgrading-expo": {
+      "source": "Gamaroff/agent-skills",
+      "sourceType": "github",
+      "skillPath": "skills/upgrading-expo/SKILL.md",
+      "computedHash": "cdbbff5cfd6f021e94599586efdfb5b7c5057f60dc06b1fc60c1ad331c8959e2"
+    },
+    "use-railway": {
+      "source": "Gamaroff/agent-skills",
+      "sourceType": "github",
+      "skillPath": "skills/use-railway/SKILL.md",
+      "computedHash": "e28e51aeee9a541080a39103693fab58f3a5ddb99a1b6e3d53e721f043ae80e9"
+    },
+    "ux-expert": {
+      "source": "Gamaroff/agent-skills",
+      "sourceType": "github",
+      "skillPath": "skills/ux-expert/SKILL.md",
+      "computedHash": "a30e3a45003f781917ede9f7d83eb6dd57be24b9d23052e2a8900c83e0ca9934"
+    },
+    "validate-story": {
+      "source": "Gamaroff/agent-skills",
+      "sourceType": "github",
+      "skillPath": "skills/validate-story/SKILL.md",
+      "computedHash": "5f42f48496deedb59e528f628d9a06d95d1450b02985ce8c26486d658fff71ce"
+    }
+  }
+}

@@ -1,0 +1,41 @@
+schema: 1
+story: '1.1'
+story_title: 'Add health route'
+gate: PASS
+status_reason: 'All 4 ACs verified. 100% test coverage. No issues found.'
+reviewer: 'QA Engineer (automated)'
+updated: '2026-05-11T13:30:00Z'
+
+top_issues: []
+waiver:
+  active: false
+
+quality_score: 100
+expires: '2026-05-25T13:30:00Z'
+
+evidence:
+  tests_reviewed: 1
+  risks_identified: 0
+  trace:
+    ac_covered: [1, 2, 3, 4]
+    ac_gaps: []
+
+nfr_validation:
+  security:
+    status: PASS
+    notes: 'No auth required by design; no sensitive data; no input surface'
+  performance:
+    status: PASS
+    notes: 'Single synchronous JSON response; no I/O; sub-10ms expected'
+  reliability:
+    status: PASS
+    notes: 'Stateless route; registered before app.listen; trivial failure surface'
+  maintainability:
+    status: PASS
+    notes: '100% coverage; co-located test; clean Router pattern'
+
+recommendations:
+  immediate: []
+  future:
+    - action: 'Consider adding --detectOpenHandles or separating server start from app export to clean up Jest open-handles warning'
+      refs: ['src/index.js']
